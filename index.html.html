@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anusha Singh — Data Analyst Portfolio</title>
+<meta name="claude:search" content="Portfolio of Anusha Singh, an entry-level data analyst. A clean résumé view lists projects, skills, certifications and education, and a playable top-down browser game lets visitors collect each project and credential. Similar to an interactive résumé or gamified CV.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf7;--card:#fff;--ink:#14161a;--mut:#5b6170;--line:#e6e6df;--ac:#4f46e5;--soft:#eef0ff;--ok:#0d9488;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1015;--card:#161922;--ink:#eef0f5;--mut:#a0a6b5;--line:#262a36;--ac:#8b86ff;--soft:#1e2140;--ok:#2dd4bf}}
+:root[data-theme="dark"]{--bg:#0e1015;--card:#161922;--ink:#eef0f5;--mut:#a0a6b5;--line:#262a36;--ac:#8b86ff;--soft:#1e2140;--ok:#2dd4bf}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(16px,5vw);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{font:700 17px Sora,sans-serif;background:none}
+.tog{display:flex;background:var(--soft);border-radius:12px;padding:3px}
+.tog button{background:none;padding:7px 14px;border-radius:9px;font-weight:600;font-size:14px;color:var(--mut)}
+.tog button.on{background:var(--ac);color:#fff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section.blk{padding:56px 0 0}
+.eyebrow{font:600 12px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+.hero{padding:64px 0 8px}
+.hero h1{font-size:clamp(34px,6vw,60px);font-weight:800;max-width:15em;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero p{color:var(--mut);max-width:40em;font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{padding:12px 20px;border-radius:12px;font-weight:600;background:var(--ink);color:var(--bg)}
+.btn.p{background:var(--ac);color:#fff}
+.btn.g{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{font:800 30px Sora;color:var(--ac);display:block}
+.stat span{color:var(--mut);font-size:14px}
+h2{font-size:clamp(24px,3.5vw,32px);margin:6px 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:500;color:var(--mut)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tag{padding:3px 9px;border-radius:7px;background:var(--soft);color:var(--ac);font-size:12px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:18px}
+.proj{display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s;text-align:left;width:100%}
+.proj:hover{transform:translateY(-3px);border-color:var(--ac)}
+.proj h3{font-size:19px}.proj p{margin:0;color:var(--mut);font-size:14px}
+.tl{border-left:2px solid var(--line);padding-left:20px;display:grid;gap:18px}
+.tl div{position:relative}.tl div::before{content:"";position:absolute;left:-27px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.tl small,.mut{color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+footer{padding:56px 0 48px;color:var(--mut);font-size:14px}
+#modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,10,16,.6)}
+#modal.on{display:flex}
+.sheet{background:var(--card);border-radius:22px;max-width:620px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative;border:1px solid var(--line)}
+.sheet h3{font-size:24px;margin:10px 0 14px}.sheet h4{margin:16px 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac)}
+.sheet p,.sheet li{color:var(--mut);margin:0;font-size:15px}.sheet ul{padding-left:18px;margin:0}
+.x{position:absolute;right:16px;top:14px;width:34px;height:34px;border-radius:10px;background:var(--soft);font-size:20px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;transition:.25s;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:14px;z-index:300;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+/* GAME */
+#play{position:fixed;inset:0;z-index:40;background:#0b0e17;display:none;color:#eef0f5;font-family:Inter,sans-serif}
+#play.on{display:block}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.hud{position:absolute;left:0;right:0;top:calc(70px + env(safe-area-inset-top,0px));display:flex;justify-content:space-between;gap:10px;padding:0 16px;pointer-events:none;flex-wrap:wrap}
+.pill{background:rgba(20,24,38,.85);border:1px solid #2b3148;border-radius:14px;padding:8px 14px;font-size:13px;backdrop-filter:blur(8px)}
+.pill b{font:700 18px Sora;color:#fff}
+.bar{width:140px;height:6px;background:#2b3148;border-radius:9px;margin-top:5px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8b86ff,#2dd4bf);transition:width .4s}
+.ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,10,18,.72);z-index:5}
+.ov.on{display:flex}
+.panel{background:#161a29;border:1px solid #2b3148;border-radius:22px;padding:28px;max-width:480px;width:100%;max-height:84vh;overflow:auto;color:#eef0f5}
+.panel h2{font-size:26px;margin:8px 0 10px;color:#fff}.panel h4{margin:14px 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8b86ff}
+.panel p,.panel li{color:#aab0c2;font-size:15px;margin:0}.panel ul{padding-left:18px;margin:0}
+.panel .btn{background:#8b86ff;color:#0b0e17}.panel .btn.g{background:transparent;border:1px solid #3a4160;color:#eef0f5}
+.panel .tag{background:#242a48;color:#b7b4ff}
+</style>
+</head>
+<body>
+<nav>
+  <button class="brand" onclick="go('resume')">Anusha Singh</button>
+  <div class="tog"><button id="t-resume" class="on" onclick="go('resume')">Résumé</button><button id="t-play" onclick="go('play')">▶ Play the quest</button></div>
+</nav>
+
+<main id="resume">
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Data Analyst · India</div>
+    <h1>I turn messy data into <em>decisions</em> people can act on.</h1>
+    <p>BCA (Data Science) graduate with 8 end-to-end analytics projects and 5 certifications across SQL, Power BI, Excel and Python. I clean and model data, build KPI dashboards, and translate findings into clear business recommendations.</p>
+    <div class="row">
+      <button class="btn p" onclick="cp('anushasingh2512@gmail.com','Email copied')">anushasingh2512@gmail.com</button>
+      <button class="btn g" onclick="cp('+91 7982583482','Phone copied')">+91 7982583482</button>
+      <a class="btn g" href="https://github.com/anusha25sawarn-spec" target="_blank" rel="noopener noreferrer" style="text-decoration:none">GitHub ↗</a>
+      <button class="btn g" onclick="go('play')">▶ Play the Data Quest</button>
+    </div>
+    <div class="stats">
+      <div class="card stat"><b>8</b><span>End-to-end projects</span></div>
+      <div class="card stat"><b>5</b><span>Certifications &amp; simulations</span></div>
+      <div class="card stat"><b>2023–26</b><span>BCA Data Science, J.C. Bose University</span></div>
+      <div class="card stat"><b>91% · 92%</b><span>Class 12 · Class 10</span></div>
+    </div>
+  </div>
+
+  <section class="blk"><div class="eyebrow">Selected work</div><h2>Projects</h2>
+    <div class="chips" id="pf"></div><div class="grid" id="pg"></div></section>
+
+  <section class="blk"><div class="eyebrow">Toolkit</div><h2>Core skills</h2><div class="grid" id="sk"></div></section>
+
+  <section class="blk two">
+    <div><div class="eyebrow">Credentials</div><h2>Certifications</h2><div class="tl" id="ce"></div></div>
+    <div><div class="eyebrow">Academic record</div><h2>Education</h2><div class="tl">
+      <div><b>BCA, Data Science</b> · 2023–2026<br><span class="mut">Aravali College of Engineering and Management, J.C. Bose University of Science and Technology</span></div>
+      <div><b>Senior Secondary (Class 12)</b> · 2022 · 91%<br><span class="mut">Modern Public School</span></div>
+      <div><b>Secondary (Class 10)</b> · 2020 · 92%<br><span class="mut">Modern Public School</span></div>
+      <div><b>Languages</b><br><span class="mut">English, Hindi</span></div></div></div>
+  </section>
+  <footer>© Anusha Singh · Data Analyst Portfolio</footer>
+</div>
+</main>
+
+<div id="modal" onclick="if(event.target===this)cm()"><div class="sheet" id="mb"></div></div>
+
+<section id="play">
+  <canvas id="cv"></canvas>
+  <div class="hud">
+    <div class="pill">XP <b id="sc">0</b></div>
+    <div class="pill">Collected <b id="gt">0</b>/13<div class="bar"><i id="br"></i></div></div>
+  </div>
+  <div class="ov on" id="start"><div class="panel">
+    <span class="tag">Data Quest</span><h2>Collect every insight.</h2>
+    <p>Explore four zones and collect all 13 glowing orbs: 8 projects and 5 credentials. Dodge the roaming <b style="color:#ff5d7a">NULL</b> bugs, because dirty data costs XP.</p>
+    <h4>Controls</h4><p>WASD / arrow keys, or press and drag anywhere (works on touch).</p>
+    <div class="row"><button class="btn" id="go">Start quest</button><button class="btn g" onclick="go('resume')">Skip to résumé</button></div></div></div>
+  <div class="ov" id="card"><div class="panel" id="cb"></div></div>
+  <div class="ov" id="win"><div class="panel">
+    <span class="tag">Quest complete</span><h2>All 13 collected.</h2>
+    <p>Final score: <b id="fs" style="color:#fff"></b> XP. Thanks for exploring. If you liked what you found, let’s talk.</p>
+    <div class="row"><button class="btn" onclick="cp('anushasingh2512@gmail.com','Email copied')">Copy email</button>
+    <button class="btn g" onclick="go('resume')">View résumé</button><button class="btn g" onclick="reset()">Play again</button></div></div></div>
+</section>
+<div id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const PROJ=[
+{id:1,t:"HR Data Analytics Dashboard",k:"Power BI",z:"bi",s:"Interactive dashboard covering headcount, average salary, leave balances, job-role distribution, age profile and recruitment trends for workforce monitoring.",p:"HR teams needed unified visibility into headcount, pay, leave and hiring.",a:"Modelled HR records in Power BI and built visual breakdowns by role, age and recruitment timeline.",i:["Tracked headcount, salary benchmarks and leave balances across roles.","Surfaced age distribution and hiring trends to support workforce planning."],tl:["Power BI","Power Query","Data Modelling","KPI Reporting"]},
+{id:2,t:"Hospital Yearly Analysis",k:"Power BI",z:"bi",s:"KPI dashboard on patient activity, treatment costs, outcomes, ER performance, demographics and departmental workload.",p:"Administrators needed consolidated reporting on patient activity, costs and ER performance.",a:"Designed an annual KPI dashboard tracking demographics, departmental workload and outcomes.",i:["Monitored ER throughput, treatment cost efficiency and yearly admissions.","Compared departmental workload across patient demographic segments."],tl:["Power BI","KPI Analysis","Data Visualization"]},
+{id:3,t:"Data Professional Survey Dashboard",k:"Power BI",z:"bi",s:"Cleaned and transformed survey data with Power Query and built an interactive dashboard to communicate trends and findings.",p:"Raw survey responses needed cleansing and standardization before analysis.",a:"Cleaned the tables in Power Query and built a storytelling dashboard in Power BI.",i:["Standardized salary ranges, job titles and tool preferences.","Communicated data-career trends and satisfaction metrics clearly."],tl:["Power BI","Power Query","Data Transformation"]},
+{id:4,t:"Sales Dashboard Analysis",k:"Excel",z:"bi",s:"Interactive PivotTable dashboard analyzing sales, profit, quantity sold, product and regional performance, and trends.",p:"Regional sales and profit data needed a fast, interactive reporting layer.",a:"Cleaned transactional records and built PivotTables, formulas and KPI charts in Excel.",i:["Tracked revenue, profit and unit volume across regions and products.","Enabled slicer-based filtering for monthly and regional reviews."],tl:["Excel","PivotTables","Formulas","KPI Reporting"]},
+{id:5,t:"Delinquency Analysis & Prediction",k:"Python",z:"py",s:"EDA and risk profiling to identify patterns linked to delinquency, with data preparation and predictive analytics supporting risk-focused recommendations.",p:"High credit delinquency requires early identification of behavioral and financial risk factors.",a:"Ran exploratory analysis, data preparation and risk profiling with Python, Pandas and NumPy.",i:["Isolated account attributes linked to payment delinquency.","Supported risk-focused business recommendations."],tl:["Python","Pandas","NumPy","Predictive Analytics"]},
+{id:6,t:"Diwali Sales EDA",k:"Python",z:"py",s:"Cleaned and explored sales data to uncover purchasing patterns, product performance, demographics and trends.",p:"Retail teams wanted to understand seasonal demographics and top product categories.",a:"Cleaned null values and visualized purchasing patterns with Pandas, Matplotlib and Seaborn.",i:["Identified peak-purchasing age groups, states and occupations.","Highlighted top festive categories to inform inventory."],tl:["Python","Pandas","Matplotlib","Seaborn"]},
+{id:7,t:"Zomato Exploratory Data Analysis",k:"Python",z:"py",s:"Analyzed restaurant ratings, cuisines, pricing and service patterns to surface customer and business insights.",p:"Marketplace data needed structured exploration across ratings, cuisines, pricing and delivery.",a:"Cleaned data and built multivariate visualizations with Pandas, Matplotlib and Seaborn.",i:["Examined how online ordering and table booking relate to ratings.","Mapped cuisine clusters and price tiers across locations."],tl:["Python","Pandas","Matplotlib","Seaborn"]},
+{id:8,t:"Music Store Database Analysis",k:"SQL",z:"sql",s:"SQL queries (joins, GROUP BY, CTEs, window functions, CASE) answering business questions on purchasing behavior, sales, genres, artists, revenue and customer spending.",p:"Stakeholders needed answers on revenue, genre popularity and top customers across relational tables.",a:"Wrote modular SQL using multi-table joins, CTEs, CASE statements and window ranking functions.",i:["Ranked top customers by country and spend.","Identified top-earning artists and genres."],tl:["SQL","Joins","CTEs","Window Functions"]}];
+const CERT=[
+{t:"Claude 101",o:"DataCamp",d:"December 2026",z:"cert"},
+{t:"Introduction to Data for Decision Makers Job Simulation",o:"Forage · Campaign Performance Analysis, Communicating Findings",d:"October 2026",z:"cert"},
+{t:"Power BI Data Modelling Basics Tutorial Course",o:"Certificate ID: 10821215",d:"October 2026",z:"cert"},
+{t:"GenAI Powered Data Analytics Job Simulation",o:"Forage",d:"September 2026",z:"cert"},
+{t:"Introduction to SQL",o:"Simplilearn",d:"September 2026",z:"sql"}];
+const SK=[["Data Analysis",["Python","Pandas","NumPy","EDA","Data Cleaning","Predictive Analytics","Risk Profiling"]],["SQL",["Joins","CTEs","Aggregations","GROUP BY","CASE","Window Functions","Ranking"]],["Excel",["Formulas","Data Cleaning","PivotTables","Charts","Dashboards","KPI Reporting"]],["Power BI",["Power Query","Data Transformation","Data Modelling","Interactive Dashboards","KPI Analysis","Data Visualization"]],["Visualization & Tools",["Matplotlib","Seaborn","Jupyter Notebook","Git","GitHub"]],["Business Skills",["Campaign Performance Analysis","Business Problem Solving","Data Storytelling","Communicating Insights","Generative AI for Analytics"]]];
+
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),2200)}
+function cp(v,m){const a=document.createElement("textarea");a.value=v;a.style.cssText="position:fixed;opacity:0";document.body.appendChild(a);a.select();try{document.execCommand("copy");toast(m)}catch(e){toast("Copy unavailable")}a.remove()}
+function go(v){location.hash=v;view()}
+function view(){const p=location.hash==="#play";$("#play").classList.toggle("on",p);$("#resume").style.display=p?"none":"block";$("#t-play").classList.toggle("on",p);$("#t-resume").classList.toggle("on",!p);if(p){rs();if(!run&&!$("#start").classList.contains("on")&&!$("#card").classList.contains("on")&&!$("#win").classList.contains("on"))$("#start").classList.add("on")}else{run=false;window.scrollTo(0,0)}}
+
+// RESUME RENDER
+function rp(f){$("#pg").innerHTML=PROJ.filter(p=>f==="All"||p.k===f).map(p=>`<button class="card proj" onclick="om(${p.id})"><div><span class="tag">${p.k}</span></div><h3>${p.t}</h3><p>${p.s}</p><span class="mut" style="font-size:13px">${p.tl.slice(0,3).join(" · ")} · <b style="color:var(--ac)">Details →</b></span></button>`).join("")}
+function filt(){const ks=["All","Power BI","Python","SQL","Excel"];$("#pf").innerHTML=ks.map(k=>`<button class="chip ${k==="All"?"on":""}" data-k="${k}">${k}${k==="All"?" (8)":" ("+PROJ.filter(p=>p.k===k).length+")"}</button>`).join("");
+document.querySelectorAll("#pf .chip").forEach(b=>b.onclick=()=>{document.querySelectorAll("#pf .chip").forEach(x=>x.classList.remove("on"));b.classList.add("on");rp(b.dataset.k)})}
+function om(id){const p=PROJ.find(x=>x.id===id);$("#mb").innerHTML=`<button class="x" onclick="cm()" aria-label="Close">×</button><span class="tag">${p.k}</span><h3>${p.t}</h3><h4>Problem</h4><p>${p.p}</p><h4>Approach</h4><p>${p.a}</p><h4>Key outcomes</h4><ul>${p.i.map(i=>`<li>${i}</li>`).join("")}</ul><h4>Tools</h4><div class="chips">${p.tl.map(t=>`<span class="chip">${t}</span>`).join("")}</div>`;$("#modal").classList.add("on")}
+function cm(){$("#modal").classList.remove("on")}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")cm()});
+$("#sk").innerHTML=SK.map(([c,a])=>`<div class="card"><h3 style="font-size:17px;margin-bottom:12px">${c}</h3><div class="chips">${a.map(s=>`<span class="chip">${s}</span>`).join("")}</div></div>`).join("");
+$("#ce").innerHTML=CERT.map(c=>`<div><b>${c.t}</b><br><span class="mut">${c.o} · ${c.d}</span></div>`).join("");
+filt();rp("All");
+
+// GAME
+const ZN={py:{n:"Python Peaks",c:"#8b86ff",x:30,y:30,w:840,h:500},bi:{n:"BI Basin",c:"#2dd4bf",x:900,y:30,w:870,h:500},sql:{n:"SQL Sea",c:"#ffb020",x:30,y:560,w:840,h:490},cert:{n:"Credential Citadel",c:"#ff6b8a",x:900,y:560,w:870,h:490}};
+const WW=1800,WH=1080,cv=$("#cv"),c=cv.getContext("2d");
+let W,H,D,run=false,paused=false,P,keys={},tg=null,orbs=[],bugs=[],score=0,got=0,hit=0,last=0,trail=[],msg="",msgT=0;
+const items=[...PROJ.map(p=>({title:p.t,kind:p.k+" project",z:p.z,body:p.s,list:p.i,tools:p.tl})),...CERT.map(x=>({title:x.t,kind:"Credential",z:x.z,body:x.o+" · "+x.d,list:null,tools:null}))];
+function rs(){D=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D}
+addEventListener("resize",rs);
+function reset(){score=0;got=0;hit=0;P={x:900,y:540,r:11};trail=[];tg=null;
+const cnt={};items.forEach(i=>cnt[i.z]=(cnt[i.z]||0)+1);const idx={};
+orbs=items.map(i=>{const z=ZN[i.z],n=cnt[i.z],k=idx[i.z]=(idx[i.z]||0)+1;return{...i,x:z.x+z.w*k/(n+1),y:z.y+z.h/2+(k%2?-70:70),done:false}});
+bugs=Array.from({length:7},(_,i)=>({x:200+i*230,y:i%2?250:800,vx:(i%2?1:-1)*(55+i*9),vy:(i%3-1)*50+30}));
+upd();$("#win").classList.remove("on");$("#card").classList.remove("on");paused=false;run=true;last=performance.now();requestAnimationFrame(loop)}
+function upd(){$("#sc").textContent=score;$("#gt").textContent=got;$("#br").style.width=got/13*100+"%"}
+$("#go").onclick=()=>{$("#start").classList.remove("on");reset()};
+function showCard(o){paused=true;$("#cb").innerHTML=`<span class="tag">${o.kind}</span><h2>${o.title}</h2><p>${o.body}</p>${o.list?`<h4>Key outcomes</h4><ul>${o.list.map(l=>`<li>${l}</li>`).join("")}</ul>`:""}${o.tools?`<h4>Tools</h4><div class="chips">${o.tools.map(t=>`<span class="tag">${t}</span>`).join("")}</div>`:""}<div class="row"><button class="btn" id="nx">${got===13?"Finish quest":"Continue →"}</button></div>`;
+$("#card").classList.add("on");$("#nx").onclick=()=>{$("#card").classList.remove("on");if(got===13){$("#fs").textContent=score;$("#win").classList.add("on");run=false}else{paused=false;last=performance.now()}}}
+addEventListener("keydown",e=>{keys[e.key.toLowerCase()]=true;if(run&&e.key.startsWith("Arrow"))e.preventDefault()});
+addEventListener("keyup",e=>keys[e.key.toLowerCase()]=false);
+cv.addEventListener("pointerdown",e=>{tg={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",e=>{if(tg)tg={x:e.clientX,y:e.clientY}});
+cv.addEventListener("pointerup",()=>tg=null);cv.addEventListener("pointercancel",()=>tg=null);
+function off(){return{x:W>=WW?(W-WW)/2:-Math.max(0,Math.min(WW-W,P.x-W/2)),y:H>=WH?(H-WH)/2:-Math.max(0,Math.min(WH-H,P.y-H/2))}}
+function loop(now){if(!run)return;requestAnimationFrame(loop);const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused)step(dt);draw(now/1000)}
+function step(dt){let dx=0,dy=0;
+if(keys.a||keys.arrowleft)dx--;if(keys.d||keys.arrowright)dx++;if(keys.w||keys.arrowup)dy--;if(keys.s||keys.arrowdown)dy++;
+if(tg){const o=off(),ex=tg.x-o.x-P.x,ey=tg.y-o.y-P.y,d=Math.hypot(ex,ey);if(d>10){dx=ex/d;dy=ey/d}}
+const m=Math.hypot(dx,dy)||1,sp=230;P.x=Math.max(14,Math.min(WW-14,P.x+dx/m*sp*dt*(dx||dy?1:0)));P.y=Math.max(14,Math.min(WH-14,P.y+dy/m*sp*dt*(dx||dy?1:0)));
+trail.push({x:P.x,y:P.y});if(trail.length>14)trail.shift();
+bugs.forEach(b=>{b.x+=b.vx*dt;b.y+=b.vy*dt;if(b.x<14||b.x>WW-14)b.vx*=-1;if(b.y<14||b.y>WH-14)b.vy*=-1;
+const d=Math.hypot(b.x-P.x,b.y-P.y);if(d<P.r+12&&hit<=0){hit=.8;score=Math.max(0,score-20);const k=d||1;P.x=Math.max(14,Math.min(WW-14,P.x+(P.x-b.x)/k*70));P.y=Math.max(14,Math.min(WH-14,P.y+(P.y-b.y)/k*70));msg="Dirty data! −20 XP";msgT=1.4;upd()}});
+hit-=dt;msgT-=dt;
+for(const o of orbs){if(!o.done&&Math.hypot(o.x-P.x,o.y-P.y)<P.r+20){o.done=true;got++;score+=100;upd();showCard(o);break}}}
+function draw(t){c.setTransform(D,0,0,D,0,0);c.fillStyle="#0b0e17";c.fillRect(0,0,W,H);const o=off();c.save();c.translate(o.x,o.y);
+c.strokeStyle="rgba(255,255,255,.04)";c.lineWidth=1;for(let x=0;x<=WW;x+=60){c.beginPath();c.moveTo(x,0);c.lineTo(x,WH);c.stroke()}for(let y=0;y<=WH;y+=60){c.beginPath();c.moveTo(0,y);c.lineTo(WW,y);c.stroke()}
+c.strokeStyle="#3a4160";c.lineWidth=3;c.strokeRect(0,0,WW,WH);
+for(const k in ZN){const z=ZN[k];c.fillStyle=z.c+"14";c.fillRect(z.x,z.y,z.w,z.h);c.strokeStyle=z.c+"66";c.lineWidth=2;c.setLineDash([10,8]);c.strokeRect(z.x,z.y,z.w,z.h);c.setLineDash([]);c.fillStyle=z.c;c.font="700 20px Sora,sans-serif";c.fillText(z.n,z.x+20,z.y+36)}
+for(const b of orbs){const z=ZN[b.z],near=Math.hypot(b.x-P.x,b.y-P.y)<170,pu=Math.sin(t*3+b.x)*3;
+c.save();c.shadowColor=z.c;c.shadowBlur=b.done?0:24;c.fillStyle=b.done?"#2b3148":z.c;c.beginPath();c.arc(b.x,b.y,16+(b.done?0:pu),0,7);c.fill();c.restore();
+c.fillStyle="#0b0e17";c.font="700 14px Inter,sans-serif";c.textAlign="center";c.fillText(b.done?"✓":"?",b.x,b.y+5);
+if(near||b.done){c.fillStyle=b.done?"#6b7390":"#fff";c.font="600 12px Inter,sans-serif";c.fillText(b.title.length>30?b.title.slice(0,29)+"…":b.title,b.x,b.y+38)}c.textAlign="left"}
+for(const b of bugs){c.fillStyle="#ff5d7a";c.fillRect(b.x-12,b.y-12,24,24);c.fillStyle="#0b0e17";c.font="700 9px Inter,sans-serif";c.textAlign="center";c.fillText("NULL",b.x,b.y+3);c.textAlign="left"}
+trail.forEach((p,i)=>{c.fillStyle=`rgba(139,134,255,${i/trail.length*.4})`;c.beginPath();c.arc(p.x,p.y,P.r*i/trail.length,0,7);c.fill()});
+c.save();c.shadowColor="#8b86ff";c.shadowBlur=20;c.fillStyle=hit>0&&Math.floor(t*20)%2?"#ff5d7a":"#fff";c.beginPath();c.arc(P.x,P.y,P.r,0,7);c.fill();c.restore();
+c.restore();
+if(msgT>0){c.fillStyle="#ff8aa0";c.font="700 18px Sora,sans-serif";c.textAlign="center";c.fillText(msg,W/2,H-60);c.textAlign="left"}}
+/* ===== STORY MODE: Anusha's Journey (overrides the orb game) ===== */
+const ST=[
+{x:450,w:"Bit",t:"Class 10 · 92%",b:"Modern Public School, 2020. A wide-eyed girl discovers she loves finding patterns in numbers, and her first big goal is checked off."},
+{x:1000,w:"Bit",t:"Class 12 · 91%",b:"2022. Another goal reached. She still believes that every answer is hiding in the data somewhere."},
+{x:1550,w:"Bit",t:"BCA, Data Science",b:"2023–2026 at Aravali College of Engineering and Management, J.C. Bose University. The real adventure begins."},
+{x:2150,w:"Pivot",t:"Excel & Power BI",b:"Pivot the robot teaches her to turn rows into dashboards.",l:["Sales Dashboard Analysis (Excel)","HR Data Analytics Dashboard","Hospital Yearly Analysis","Data Professional Survey Dashboard"]},
+{x:2900,w:"Query",t:"SQL",b:"Query the owl shows her how to ask a database exactly the right question.",l:["Music Store Database Analysis: joins, CTEs, window functions, CASE","Introduction to SQL (Simplilearn, Sep 2026)"]},
+{x:3650,w:"Pandas",t:"Python",b:"Pandas the panda helps her clean messy data and find the story inside it.",l:["Delinquency Analysis & Prediction","Diwali Sales EDA","Zomato Exploratory Data Analysis"]},
+{x:4400,w:"Bit",t:"Five certifications",b:"Hard work, collected one badge at a time.",l:["Claude 101 · DataCamp · Dec 2026","Intro to Data for Decision Makers Simulation · Forage · Oct 2026","Power BI Data Modelling Basics · ID 10821215 · Oct 2026","GenAI Powered Data Analytics Simulation · Forage · Sep 2026","Introduction to SQL · Simplilearn · Sep 2026"]},
+{x:5150,w:"Bit",t:"Still climbing",b:"Every goal unlocked a bigger one. The next: a first role as a data analyst, and she’s ready to keep working hard for it."}];
+const DB=[750,1300,1850,2500,3250,4000,4800];
+let G,doub,stN=0,cam=0;
+const cE="#ffd166";
+function upd(){$("#sc").textContent=score;$("#gt").textContent=got;$("#br").style.width=got/8*100+"%"}
+function reset(){G={x:60,y:0,vy:0,t:0,stun:0};stN=0;score=0;got=0;msgT=0;doub=DB.map(x=>({x}));
+$(".hud .pill:nth-child(2)").innerHTML='Chapter <b id="gt">0</b>/8<div class="bar"><i id="br"></i></div>';
+$("#start .panel").innerHTML='<span class="tag">Interactive story</span><h2>Anusha’s Journey</h2><p>Follow a curious, wide-eyed girl through the goals she has already reached, and meet the companions who helped her along the way. Dodge the clouds of self-doubt and keep walking: she isn’t done yet.</p><h4>Controls</h4><p>Hold → or D to walk, Space or ↑ to jump. On touch, hold the right side to walk and tap the left side to jump.</p><div class="row"><button class="btn" id="go">Begin the journey</button><button class="btn g" onclick="go(\'resume\')">Skip to résumé</button></div>';
+$("#go").onclick=()=>{$("#start").classList.remove("on");reset()};
+$("#win .panel").innerHTML='<span class="tag">To be continued…</span><h2>She’s still climbing.</h2><p>XP earned: <b id="fs" style="color:#fff"></b>. If this story made you curious about the analyst behind it, let’s talk.</p><div class="row"><button class="btn" onclick="cp(\'anushasingh2512@gmail.com\',\'Email copied\')">Copy email</button><button class="btn g" onclick="go(\'resume\')">View résumé</button><button class="btn g" onclick="reset()">Replay</button></div>';
+$("#win").classList.remove("on");$("#card").classList.remove("on");upd();paused=false;run=true;last=performance.now();requestAnimationFrame(loop)}
+function showCard(s){paused=true;$("#cb").innerHTML=`<span class="tag">${s.w} says…</span><h2>${s.t}</h2><p>${s.b}</p>${s.l?`<h4>Goals reached</h4><ul>${s.l.map(l=>`<li>${l}</li>`).join("")}</ul>`:""}<div class="row"><button class="btn" id="nx">${stN>=ST.length?"Reach the summit":"Keep walking →"}</button></div>`;
+$("#card").classList.add("on");$("#nx").onclick=()=>{$("#card").classList.remove("on");if(stN>=ST.length){$("#fs").textContent=score;$("#win").classList.add("on");run=false}else{paused=false;last=performance.now()}}}
+addEventListener("keydown",e=>{if(run&&e.key===" ")e.preventDefault()});
+function step(dt){const go=keys.d||keys.arrowright||(tg&&tg.x>W*.4),jp=keys[" "]||keys.w||keys.arrowup||(tg&&tg.x<=W*.4);
+G.x=Math.max(0,G.x+(go?230:0)*dt*(G.stun>0?.3:1));if(jp&&G.y===0)G.vy=640;
+if(G.y>0||G.vy>0){G.vy-=1800*dt;G.y=Math.max(0,G.y+G.vy*dt);if(G.y===0)G.vy=0}
+G.t+=dt*(go?1:.25);G.stun-=dt;
+doub.forEach(d=>{if(Math.abs(d.x-G.x)<30&&G.y<40&&G.stun<=0){G.stun=.9;G.x-=80;score=Math.max(0,score-20);msg="Self-doubt! Keep going.";msgT=1.4;upd()}});
+msgT-=dt;const s=ST[stN];if(s&&G.x>=s.x){stN++;got++;score+=100;upd();showCard(s)}}
+function comp(n,x,y,t){const b=Math.sin(t*3)*4;c.save();c.translate(x,y+b);
+if(n==="Pivot"){c.fillStyle="#2dd4bf";c.fillRect(-26,-70,52,50);c.fillStyle="#0b0e17";c.fillRect(-18,-60,36,22);c.fillStyle=cE;c.fillRect(-12,-54,8,8);c.fillRect(4,-54,8,8);c.fillStyle="#2dd4bf";c.fillRect(-2,-86,4,16);c.beginPath();c.arc(0,-88,5,0,7);c.fill();c.fillRect(-20,-20,12,20);c.fillRect(8,-20,12,20)}
+else if(n==="Query"){c.fillStyle="#c08457";c.beginPath();c.ellipse(0,-40,30,40,0,0,7);c.fill();c.fillStyle="#fff";[-12,12].forEach(e=>{c.beginPath();c.arc(e,-52,11,0,7);c.fill()});c.fillStyle="#0b0e17";[-12,12].forEach(e=>{c.beginPath();c.arc(e+Math.sin(t)*2,-52,5,0,7);c.fill()});c.fillStyle=cE;c.beginPath();c.moveTo(-5,-42);c.lineTo(5,-42);c.lineTo(0,-32);c.fill()}
+else if(n==="Pandas"){c.fillStyle="#fff";c.beginPath();c.ellipse(0,-30,32,30,0,0,7);c.fill();c.beginPath();c.arc(0,-66,26,0,7);c.fill();c.fillStyle="#111";[-22,22].forEach(e=>{c.beginPath();c.arc(e,-86,9,0,7);c.fill();c.beginPath();c.ellipse(e*.45,-66,7,10,e>0?.4:-.4,0,7);c.fill()});c.fillStyle="#fff";[-1,1].forEach(e=>{c.beginPath();c.arc(e*10,-68,2.5,0,7);c.fill()})}
+else{c.shadowColor=cE;c.shadowBlur=28;c.fillStyle=cE;c.beginPath();c.arc(0,-60,12,0,7);c.fill();c.fillStyle="rgba(255,255,255,.7)";c.beginPath();c.ellipse(-14,-68,10,5,-.5,0,7);c.ellipse(14,-68,10,5,.5,0,7);c.fill()}
+c.restore()}
+function girl(x,y,t,mv){c.save();c.translate(x,y);c.scale(1.5,1.5);const a=mv?Math.sin(t*10)*.6:0;
+c.strokeStyle="#f3c9a5";c.lineWidth=5;c.lineCap="round";[a,-a].forEach(r=>{c.beginPath();c.moveTo(0,-26);c.lineTo(Math.sin(r)*14,-2);c.stroke()});
+c.fillStyle="#8b86ff";c.beginPath();c.moveTo(-5,-52);c.lineTo(5,-52);c.lineTo(15,-24);c.lineTo(-15,-24);c.fill();
+c.fillStyle="#1d1530";c.beginPath();c.arc(0,-74,15,0,7);c.fill();c.beginPath();c.arc(-2,-92,7,0,7);c.fill();c.fillStyle="#ff6b8a";c.beginPath();c.arc(5,-88,3.5,0,7);c.fill();
+c.fillStyle="#f3c9a5";c.beginPath();c.arc(1,-68,12,0,7);c.fill();
+c.fillStyle="#fff";[-3,7].forEach(e=>{c.beginPath();c.arc(e+1,-70,4.2,0,7);c.fill()});c.fillStyle="#2a1b3d";[-3,7].forEach(e=>{c.beginPath();c.arc(e+2,-70,2.4,0,7);c.fill()});c.fillStyle="#fff";[-3,7].forEach(e=>{c.beginPath();c.arc(e+3,-71,.9,0,7);c.fill()});
+c.fillStyle="rgba(255,107,138,.5)";c.beginPath();c.arc(10,-63,2.6,0,7);c.fill();c.restore()}
+function draw(t){const gy=H*.76;cam=Math.max(0,G.x-W*.3);
+const gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,"#1a1340");gr.addColorStop(.7,"#3b2a6b");gr.addColorStop(1,"#f2a65a");c.setTransform(D,0,0,D,0,0);c.fillStyle=gr;c.fillRect(0,0,W,H);
+c.fillStyle="#fff";for(let i=0;i<60;i++){c.globalAlpha=.3+.5*Math.abs(Math.sin(t+i));c.fillRect((i*197-cam*.05)%W<0?(i*197-cam*.05)%W+W:(i*197-cam*.05)%W,(i*83)%(gy-120),2,2)}c.globalAlpha=1;
+c.fillStyle="#fff6d6";c.beginPath();c.arc(W*.8,H*.18,34,0,7);c.fill();
+[[.2,"#2b2060",160],[.45,"#1d1648",110]].forEach(([f,col,h])=>{c.fillStyle=col;const k0=Math.floor(cam*f/320);for(let i=-1;i<W/320+3;i++){const k=i+k0,bx=k*320-cam*f,hh=h+((k*47)%5+5)%5*22;c.beginPath();c.moveTo(bx-200,gy);c.lineTo(bx,gy-hh);c.lineTo(bx+200,gy);c.fill()}});
+c.fillStyle="#2a1f52";c.fillRect(0,gy,W,H-gy);c.fillStyle="#8b86ff";c.fillRect(0,gy,W,3);
+const ox=-cam+W*0;c.save();c.translate(ox,0);
+ST.forEach((s,i)=>{const done=i<stN;c.fillStyle=done?"#2dd4bf":"#6b7390";c.fillRect(s.x+40,gy-90,4,90);c.fillRect(s.x+40,gy-90,84,26);c.fillStyle="#0b0e17";c.font="700 11px Inter,sans-serif";c.fillText((i+1)+" · "+s.t.slice(0,13),s.x+46,gy-72);if(s.w!=="Bit"||i===ST.length-1)comp(s.w,s.x+190,gy,t)});
+doub.forEach(d=>{c.fillStyle="rgba(150,155,175,.85)";c.beginPath();c.arc(d.x,gy-26,18,0,7);c.arc(d.x+16,gy-20,14,0,7);c.arc(d.x-16,gy-20,13,0,7);c.fill();c.fillStyle="#0b0e17";c.font="600 10px Inter,sans-serif";c.textAlign="center";c.fillText("“can’t”",d.x,gy-22);c.textAlign="left"});
+const fl=(G.stun>0&&Math.floor(t*16)%2);if(!fl)girl(G.x,gy-G.y,G.t,keys.d||keys.arrowright||(tg&&tg.x>W*.4));
+comp("Bit",G.x-50,gy-80-G.y*.4+Math.sin(t*2)*8,t);c.restore();
+if(msgT>0){c.fillStyle="#ffb3c1";c.font="700 18px Sora,sans-serif";c.textAlign="center";c.fillText(msg,W/2,H*.3);c.textAlign="left"}}
+/* ===== MOTIVATION HELPERS ===== */
+const MT={teacher:{c:'#ffd166',m:'Your teachers believe in you.'},parents:{c:'#ff8fb1',m:'Your parents are always there for you.'},promise:{c:'#bfe9ff',m:'You have promises to fulfil.'},self:{c:'#ff6b8a',m:'You believe in yourself.'},step:{c:'#8b86ff',m:'Don’t back out. Just one more step.'}};
+const PKD=[[600,'teacher',60],[950,'step',170],[1150,'parents',60],[1700,'promise',170],[2000,'self',60],[2350,'teacher',170],[2700,'parents',60],[3000,'step',170],[3450,'promise',60],[3850,'self',170],[4200,'teacher',60],[4650,'parents',170],[4950,'step',60]];
+let PK=[],bel=0,pm='',pmT=0,pc='#fff',parts=[];
+function ub(){let e=$('#bl');if(!e){$('.hud').insertAdjacentHTML('beforeend',`<div class='pill'>Belief shield <b id='bl'></b></div>`);e=$('#bl')}e.textContent=bel?'♥'.repeat(bel):'0'}
+function setStart(){$('#start .panel').innerHTML=`<span class='tag'>Interactive story</span><h2>Anusha’s Journey</h2><p>Follow a curious, wide-eyed girl through the goals she has already reached, and meet the companions who helped her. Jump over the clouds of self-doubt and keep walking: she isn’t done yet.</p><p style='margin-top:8px'>Collect the glowing helpers on the way: <b style='color:#ffd166'>fireflies</b> (teachers who believe in you), <b style='color:#ff8fb1'>butterflies</b> (parents who stand by you), <b style='color:#bfe9ff'>snowdrops</b> (promises to fulfil), <b style='color:#ff6b8a'>flowers</b> (belief in yourself) and <b style='color:#8b86ff'>lanterns</b> (don’t back out, one more step). Each one adds a belief shield (max 3) that blocks the next self-doubt.</p><h4>Controls</h4><p>Hold → or D to walk, Space or ↑ to jump. On touch, hold the right side to walk and tap the left side to jump.</p><div class='row'><button class='btn' id='go'>Begin the journey</button><button class='btn g' id='skip'>Skip to résumé</button></div>`;
+$('#go').onclick=()=>{$('#start').classList.remove('on');reset()};$('#skip').onclick=()=>go('resume');
+$('.hud .pill:nth-child(2)').innerHTML=`Chapter <b id='gt'>0</b>/8<div class='bar'><i id='br'></i></div>`;ub()}
+setStart();
+function pk(k,x,y,t){c.save();c.translate(x,y);const col=MT[k].c;c.shadowColor=col;c.shadowBlur=20;c.fillStyle=col;
+if(k==='teacher'){c.beginPath();c.arc(0,0,7,0,7);c.fill();c.fillStyle='rgba(255,255,255,.75)';c.beginPath();c.ellipse(-8,-6,8,4,-.5,0,7);c.ellipse(8,-6,8,4,.5,0,7);c.fill()}
+else if(k==='parents'){const f=Math.abs(Math.sin(t*7));c.beginPath();c.ellipse(-9*f-2,-3,9*f+1,12,-.3,0,7);c.ellipse(9*f+2,-3,9*f+1,12,.3,0,7);c.fill();c.fillStyle='#5b3a7a';c.fillRect(-1.5,-10,3,20)}
+else if(k==='promise'){c.shadowBlur=12;c.strokeStyle='#5fb98a';c.lineWidth=3;c.beginPath();c.moveTo(0,24);c.quadraticCurveTo(0,-6,7,-8);c.stroke();c.fillStyle='#fff';[[2,2,.5],[8,4,0],[14,2,-.5]].forEach(a=>{c.beginPath();c.ellipse(a[0]-2,a[1]+2,4,10,a[2],0,7);c.fill()})}
+else if(k==='self'){c.strokeStyle='#5fb98a';c.lineWidth=3;c.beginPath();c.moveTo(0,24);c.lineTo(0,4);c.stroke();for(let i=0;i<5;i++){c.beginPath();c.arc(Math.cos(i*1.2566)*8,Math.sin(i*1.2566)*8,6,0,7);c.fill()}c.fillStyle='#ffd166';c.beginPath();c.arc(0,0,5,0,7);c.fill()}
+else{c.beginPath();c.moveTo(0,-15);c.lineTo(10,0);c.lineTo(0,15);c.lineTo(-10,0);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(0,0,3,0,7);c.fill()}
+c.restore()}
+const _r=reset,_s=step,_d=draw;
+reset=function(){_r();setStart();PK=PKD.map(a=>({x:a[0],k:a[1],h:a[2],d:0}));bel=0;parts=[];pmT=0;ub()};
+step=function(dt){const ps0=G.stun;_s(dt);
+if(G.stun>.8&&ps0<=0&&bel>0){G.stun=0;G.x+=80;score+=20;bel--;msg='Your belief shielded you!';msgT=1.4;upd();ub()}
+PK.forEach(p=>{if(!p.d&&Math.abs(G.x-p.x)<34&&G.y<p.h+15&&G.y+130>p.h-15){p.d=1;bel=Math.min(3,bel+1);score+=50;pm=MT[p.k].m;pc=MT[p.k].c;pmT=2.6;for(let i=0;i<14;i++)parts.push({x:p.x,y:p.h,vx:(Math.random()-.5)*160,vy:Math.random()*160,l:1,c:pc});upd();ub()}});
+pmT-=dt;parts.forEach(q=>{q.x+=q.vx*dt;q.y+=q.vy*dt;q.vy-=300*dt;q.l-=dt});parts=parts.filter(q=>q.l>0)};
+draw=function(t){_d(t);const gy=H*.76;c.save();c.translate(-cam,0);
+PK.forEach(p=>{if(p.d)return;const y=gy-p.h+Math.sin(t*2+p.x)*6;pk(p.k,p.x,y,t);if(Math.abs(G.x-p.x)<260){c.fillStyle='#fff';c.font='600 11px Inter,sans-serif';c.textAlign='center';c.fillText(MT[p.k].m,p.x,y-28);c.textAlign='left'}});
+parts.forEach(q=>{c.globalAlpha=Math.max(0,q.l);c.fillStyle=q.c;c.beginPath();c.arc(q.x,gy-q.y,3,0,7);c.fill()});c.globalAlpha=1;c.restore();
+if(pmT>0){c.globalAlpha=Math.min(1,pmT);c.fillStyle=pc;c.font='700 20px Sora,sans-serif';c.textAlign='center';c.fillText(pm,W/2,H*.2);c.textAlign='left';c.globalAlpha=1}};
+/* ===== INTERACTIVE RESUME ===== */
+let cK='All',cQ='',cS='',curId=1;
+const pcard=p=>`<button class='card proj' onclick='om(${p.id})'><div><span class='tag'>${p.k}</span></div><h3>${p.t}</h3><p>${p.s}</p><span class='mut' style='font-size:13px'>${p.tl.slice(0,3).join(' · ')} · <b style='color:var(--ac)'>Details →</b></span></button>`;
+rp=function(f){if(f!==undefined)cK=f;const q=cQ.toLowerCase(),s=cS.toLowerCase();
+const L=PROJ.filter(p=>(cK==='All'||p.k===cK)&&(!q||(p.t+p.s+p.tl.join()).toLowerCase().includes(q))&&(!s||(p.t+p.s+p.a+p.k+p.tl.join()).toLowerCase().includes(s)));
+$('#pg').innerHTML=L.length?L.map(pcard).join(''):`<p class='mut'>No project matches yet. Try another filter.</p>`;
+$('#pinfo').innerHTML=cS?`<button class='chip on' data-s='${cS}'>Skill: ${cS} ✕</button>`:''};
+function rk(){$('#sk').innerHTML=SK.map(a=>`<div class='card'><h3 style='font-size:17px;margin-bottom:12px'>${a[0]}</h3><div class='chips'>${a[1].map(s=>`<button class='chip ${s===cS?'on':''}' data-s='${s}'>${s}</button>`).join('')}</div></div>`).join('')}
+function ps(s){cS=cS===s?'':s;cK='All';document.querySelectorAll('#pf .chip').forEach(x=>x.classList.toggle('on',x.dataset.k==='All'));rk();rp();if(cS)$('#pf').scrollIntoView({behavior:'smooth',block:'center'})}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)ps(b.dataset.s)});
+$('#pf').insertAdjacentHTML('beforebegin',`<div class='row' style='margin:0 0 14px;align-items:center'><input id='q' placeholder='Search projects (e.g. dashboard, SQL, EDA)…' style='flex:1;min-width:220px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit'><span id='pinfo'></span></div>`);
+$('#q').oninput=e=>{cQ=e.target.value;rp()};
+$('#sk').insertAdjacentHTML('beforebegin',`<p class='mut' style='margin:-8px 0 14px'>Tip: click any skill to see the projects that use it.</p>`);
+rk();rp('All');
+const _om=om;om=function(id){curId=id;_om(id);const i=PROJ.findIndex(x=>x.id===id);$('#mb').insertAdjacentHTML('beforeend',`<div class='row' style='justify-content:space-between;align-items:center'><button class='btn g' onclick='om(${PROJ[(i+7)%8].id})'>← Previous</button><span class='mut' style='font-size:13px'>${i+1} / 8</span><button class='btn g' onclick='om(${PROJ[(i+1)%8].id})'>Next →</button></div>`)};
+document.addEventListener('keydown',e=>{if(!$('#modal').classList.contains('on'))return;const i=PROJ.findIndex(x=>x.id===curId);if(e.key==='ArrowRight')om(PROJ[(i+1)%8].id);if(e.key==='ArrowLeft')om(PROJ[(i+7)%8].id)});
+document.querySelectorAll('.stat b').forEach((b,i)=>{if(i<2){const n=+b.textContent;b.textContent='0';new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();let v=0;const iv=setInterval(()=>{b.textContent=++v;if(v>=n)clearInterval(iv)},110)}}).observe(b)}});
+addEventListener("hashchange",view);view();
+</script>
+</body>
+</html>
